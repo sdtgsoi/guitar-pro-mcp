@@ -1,8 +1,8 @@
 from mcp import types
-from mcp.server.fastmcp import FastMCP, Context
+from mcp.server.mcpserver import MCPServer, Context
 from typing import Optional, Dict, Any, List
 
-def setup_mcp_tools(mcp: FastMCP, controller) -> None:
+def setup_mcp_tools(mcp: MCPServer, controller) -> None:
     """Setup MCP tools for Guitar Pro control."""
     
     @mcp.tool("load_guitar_pro")
